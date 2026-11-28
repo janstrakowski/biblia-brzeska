@@ -2,6 +2,8 @@
 
 Repozytorium zawiera pełny tekst **Biblii Brzeskiej** (zwanej również *Biblią Radziwiłłowską*) z 1563 roku w czystym formacie tekstowym (`UTF-8`), podzielony na 66 ksiąg Starego i Nowego Testamentu oraz poszczególne rozdziały i wersety.
 
+📖 **Czytnik online (GitHub Pages):** [janstrakowski.github.io/biblia-brzeska](https://janstrakowski.github.io/biblia-brzeska/)
+
 ## O przekładzie
 
 **Biblia Brzeska** została wydana w 1563 roku w Brześciu Litewskim nakładem księcia Mikołaja Radziwiłła Czarnego. Była pierwszym w historii pełnym polskim przekładem Pisma Świętego dokonanym bezpośrednio z języków oryginalnych: hebrajskiego, aramejskiego i greckiego (z uwzględnieniem m.in. łacińskich i francuskich przekładów humanistycznych). Nad tłumaczeniem przez sześć lat w Pińczowie pracował zespół polskich i zagranicznych uczonych oraz teologów reformacyjnych (m.in. Grzegorz Orszak, Piotr Statorius-Stojeński, Jean Thenaud, Jan Łaski, Marcin Krowicki, Szymon Zacjusz, Andrzej Trzecieski, Jakub Lubelczyk).
